@@ -1,1 +1,1 @@
-# scripts hechos en bash para linux
+Scripts hechos en bash
